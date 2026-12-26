@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon | कसरावद, खरगोन</title>
+  <meta name="description" content="बिना सर्जरी के प्राकृतिक हेयर रिप्लेसमेंट और प्रीमियम मेन्स ग्रूमिंग। बैंक ऑफ इंडिया के सामने, कसरावद, जिला खरगोन। कॉल/व्हाट्सएप: +91 8305383506" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* Differentiated Brand Palette */
+      --header-navy: #040E22;
+      --hero-navy: #0D254F;
+      --hero-navy-2: #143366;
+      --lotus-rose-maroon: #561334;
+      --lotus-wine-dark: #32091E;
+      --gold: #D4AF37;
+      --gold-soft: #FFE89A;
+      --ivory: #F8F7F4;
+      --white: #FFFFFF;
+      --text-dark: #161822;
+      --text-muted: #5A6072;
+      --shadow-lg: 0 24px 60px rgba(6, 20, 46, 0.2);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --max-w: 1180px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background-color: var(--ivory);
+      color: var(--text-dark);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img, video { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { width: min(92%, var(--max-w)); margin: 0 auto; }
+    .hindi { font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif; }
+
+    /* Dakshraj Wordmark */
+    .dakshraj-wordmark { display: flex; flex-direction: column; line-height: 1.05; }
+    .dakshraj-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      background: linear-gradient(180deg, #FFF5C0 0%, #E7BE44 45%, #B88412 72%, #FFE58A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.65));
+    }
+    .dakshraj-sub {
+      color: #FFFFFF;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dakshraj-sub::before, .dakshraj-sub::after {
+      content: ""; display: inline-block; height: 1.5px; width: 14px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .dakshraj-sub::after { background: linear-gradient(90deg, var(--gold), transparent); }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 6px 14px; border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .eyebrow-gold { background: rgba(212, 175, 55, 0.16); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.45); }
+    .eyebrow-wine { background: rgba(86, 19, 52, 0.09); color: var(--lotus-rose-maroon); border: 1px solid rgba(86, 19, 52, 0.24); }
+
+    h1, h2, h3 { line-height: 1.25; font-weight: 800; }
+    .section-pad { padding: 80px 0; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
+      cursor: pointer; border: none; transition: transform 0.2s ease, box-shadow 0.25s ease;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold {
+      background: linear-gradient(135deg, #FFF0A8, #D4AF37 55%, #B8860B);
+      color: #161002;
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.3);
+    }
+    .btn-outline-light { background: transparent; color: var(--white); border: 1.5px solid rgba(255, 255, 255, 0.38); }
+    .btn-outline-light:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+
+    .map-link-btn {
+      display: inline-flex; align-items: center; gap: 8px; margin-top: 12px;
+      padding: 10px 16px; border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(212, 175, 55, 0.55);
+      color: var(--gold-soft); font-size: 0.88rem; font-weight: 700; transition: background 0.2s ease;
+    }
+    .map-link-btn:hover { background: rgba(212, 175, 55, 0.18); }
+
+    /* 1. Sticky Header */
+    .header {
+      position: sticky; top: 0; z-index: 1000;
+      background: var(--header-navy);
+      border-bottom: 1.5px solid rgba(212, 175, 55, 0.48);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; gap: 16px; }
+    .header .dakshraj-title { font-size: 1.28rem; }
+    .header .dakshraj-sub { font-size: 0.72rem; }
+
+    .nav-links { display: flex; align-items: center; gap: 20px; list-style: none; color: rgba(255, 255, 255, 0.9); font-size: 0.88rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--gold-soft); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .icon-btn {
+      width: 42px; height: 42px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: linear-gradient(145deg, #FFF0A8, #D4AF37 62%, #A9790B);
+      color: #161002; border: 2px solid #FFE89A;
+      font-size: 1.08rem; font-weight: 800;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.45);
+      transition: transform 0.2s ease;
+    }
+    .icon-btn:hover { transform: scale(1.06); }
+
+    /* Golden Round Instagram Icon (Matches Call Icon) */
+    .insta-btn {
+      width: 42px; height: 42px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: linear-gradient(145deg, #FFF0A8, #D4AF37 62%, #A9790B);
+      color: #161002;
+      border: 2px solid #FFE89A;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.45);
+      transition: transform 0.2s ease;
+    }
+    .insta-btn:hover { transform: scale(1.06); }
+    .insta-btn svg { width: 20px; height: 20px; fill: #161002; }
+
+    .menu-toggle { display: none; background: none; border: 1px solid rgba(212, 175, 55, 0.5); color: var(--gold-soft); padding: 6px 10px; border-radius: 8px; font-size: 1.2rem; cursor: pointer; }
+
+    /* 2. Hero Section */
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(212, 175, 55, 0.16), transparent 44%),
+                  linear-gradient(155deg, var(--hero-navy) 0%, var(--hero-navy-2) 65%, #0A1B3A 100%);
+      color: var(--white); padding: 68px 0 82px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 44px; align-items: center; }
+
+    .hero-brand-lockup {
+      display: inline-block; margin-bottom: 18px; padding: 12px 22px; border-radius: 14px;
+      background: linear-gradient(180deg, #07193B, #040F26); border: 2px solid var(--gold);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .hero-brand-lockup .dakshraj-title { font-size: clamp(1.65rem, 3vw, 2.3rem); }
+    .hero-brand-lockup .dakshraj-sub { font-size: 0.92rem; justify-content: center; margin-top: 2px; }
+
+    .hero h1 { font-size: clamp(1.85rem, 3.6vw, 2.85rem); margin-bottom: 16px; }
+    .hero h1 span { color: var(--gold-soft); }
+    .hero-desc { font-size: 1.04rem; color: rgba(255, 255, 255, 0.86); margin-bottom: 24px; max-width: 560px; }
+
+    .trust-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(212, 175, 55, 0.35); color: #F4F4F6; }
+    .pill i { color: var(--gold); font-style: normal; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    .hero-stage { background: rgba(255, 255, 255, 0.06); border: 1.5px solid rgba(212, 175, 55, 0.45); border-radius: 24px; padding: 14px; box-shadow: var(--shadow-lg); }
+    .hero-media { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 9 / 12; max-height: 500px; background: #08152E; margin: 0 auto; }
+    .hero-media video { width: 100%; height: 100%; object-fit: cover; }
+    .media-badge { position: absolute; bottom: 12px; left: 12px; right: 12px; background: rgba(4, 14, 34, 0.88); backdrop-filter: blur(8px); border: 1px solid rgba(212, 175, 55, 0.45); padding: 10px 14px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; }
+    .media-badge strong { display: block; font-size: 0.88rem; color: var(--gold-soft); }
+    .media-badge small { color: rgba(255, 255, 255, 0.8); font-size: 0.75rem; }
+
+    /* 3. Interactive Before/After Comparison Line + Multi-Case Switcher */
+    .ba-section { background: var(--ivory); }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 38px; }
+    .section-head h2 { font-size: clamp(1.7rem, 3vw, 2.45rem); color: var(--hero-navy); margin-bottom: 12px; }
+    .section-head p { color: var(--text-muted); font-size: 1rem; }
+
+    .ba-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    .ba-slider-wrap { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; box-shadow: var(--shadow-lg); border: 3px solid var(--gold); user-select: none; background: #10203F; }
+    .ba-slider-wrap > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .ba-before-layer { position: absolute; inset: 0; width: 50%; overflow: hidden; border-right: 3px solid var(--gold-soft); }
+    .ba-before-layer img { height: 100%; max-width: none; object-fit: cover; pointer-events: none; }
+    .ba-label { position: absolute; top: 14px; padding: 5px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 700; z-index: 4; }
+    .ba-label-before { left: 14px; background: rgba(4, 14, 34, 0.88); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.4); }
+    .ba-label-after { right: 14px; background: linear-gradient(135deg, #FFF0A8, #D4AF37); color: #1A1204; }
+    .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 6; }
+    .ba-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #FFF0A8, #D4AF37); color: var(--header-navy); display: grid; place-items: center; font-weight: 800; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); z-index: 5; pointer-events: none; border: 2px solid var(--white); }
+
+    .case-controls { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .case-nav-btn { padding: 8px 14px; border-radius: 999px; border: 1.5px solid var(--hero-navy); background: var(--white); color: var(--hero-navy); font-weight: 700; font-size: 0.85rem; cursor: pointer; }
+    .case-nav-btn:hover { background: var(--hero-navy); color: var(--gold-soft); }
+    .case-pills { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .case-pill { padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(13, 37, 79, 0.22); background: var(--white); color: var(--hero-navy); font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+    .case-pill.active { background: var(--hero-navy); color: var(--gold-soft); border-color: var(--gold); }
+    .case-caption { text-align: center; font-size: 0.86rem; color: var(--hero-navy); font-weight: 700; margin-top: 10px; }
+
+    .feature-list { display: grid; gap: 16px; margin-bottom: 22px; }
+    .feature-card { background: var(--white); padding: 18px 20px; border-radius: var(--radius-sm); border: 1px solid rgba(13, 37, 79, 0.09); display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 8px 24px rgba(6, 20, 46, 0.04); }
+    .feature-icon { width: 42px; height: 42px; border-radius: 12px; background: rgba(212, 175, 55, 0.16); color: var(--hero-navy); display: grid; place-items: center; font-size: 1.2rem; flex-shrink: 0; }
+    .feature-card h3 { font-size: 1rem; color: var(--hero-navy); margin-bottom: 4px; }
+    .feature-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    .price-note { background: rgba(212, 175, 55, 0.16); border-left: 4px solid var(--gold); padding: 14px 16px; border-radius: 10px; font-size: 0.92rem; font-weight: 600; color: var(--hero-navy); margin-bottom: 20px; }
+
+    .logo-strip { margin-top: 22px; background: var(--header-navy); color: var(--white); border: 1.5px solid rgba(212, 175, 55, 0.45); border-radius: 16px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; }
+    .logo-strip img { width: 64px; height: 64px; border-radius: 12px; object-fit: contain; background: #FFFFFF; padding: 4px; border: 2px solid var(--gold); flex-shrink: 0; }
+
+    /* 4. Lotus Luxury Salon */
+    .salon-section {
+      background: radial-gradient(circle at 14% 18%, rgba(212, 175, 55, 0.16), transparent 42%),
+                  linear-gradient(155deg, var(--lotus-rose-maroon) 0%, #440E2A 55%, var(--lotus-wine-dark) 100%);
+      color: var(--white);
+    }
+    .salon-section .section-head h2 { color: var(--white); }
+    .salon-section .section-head p { color: rgba(255, 255, 255, 0.84); }
+    .salon-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: start; }
+    .service-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .service-card { background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(212, 175, 55, 0.32); border-radius: 16px; padding: 20px; }
+    .service-card span { font-size: 1.5rem; display: block; margin-bottom: 8px; }
+    .service-card h3 { font-size: 1.02rem; color: var(--gold-soft); margin-bottom: 6px; }
+    .service-card p { font-size: 0.86rem; color: rgba(255, 255, 255, 0.82); }
+    .service-card.full { grid-column: 1 / -1; }
+
+    .booking-card { background: var(--ivory); color: var(--text-dark); border-radius: 22px; padding: 32px; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.35); border: 2px solid rgba(212, 175, 55, 0.45); }
+    .booking-card h3 { color: var(--lotus-rose-maroon); font-size: 1.4rem; margin-bottom: 6px; }
+    .booking-card > p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .form-group { margin-bottom: 15px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: block; font-size: 0.84rem; font-weight: 700; color: var(--lotus-rose-maroon); margin-bottom: 6px; }
+    input, select, textarea { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1.5px solid rgba(86, 19, 52, 0.24); background: var(--white); font-family: inherit; font-size: 0.92rem; }
+    .booking-summary { margin-top: 14px; padding: 12px; border-radius: 10px; background: rgba(86, 19, 52, 0.08); color: var(--lotus-rose-maroon); font-size: 0.86rem; display: none; }
+
+    /* 5. B2B Partner Section */
+    .partner-section { background: var(--header-navy); color: var(--white); }
+    .partner-box { background: linear-gradient(135deg, rgba(212, 175, 55, 0.14), rgba(255, 255, 255, 0.04)); border: 1.5px solid rgba(212, 175, 55, 0.38); border-radius: 24px; padding: 42px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 32px; align-items: center; }
+    .partner-box h2 { font-size: clamp(1.55rem, 2.7vw, 2.2rem); margin-bottom: 12px; }
+    .partner-box p { color: rgba(255, 255, 255, 0.84); margin-bottom: 18px; }
+    .partner-perks { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* 6. FAQ & Location */
+    .faq-section { background: var(--ivory); }
+    .faq-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: start; }
+    .accordion { display: grid; gap: 12px; }
+    .acc-item { background: var(--white); border-radius: 14px; border: 1px solid rgba(13, 37, 79, 0.1); overflow: hidden; }
+    .acc-btn { width: 100%; padding: 18px 20px; background: none; border: none; text-align: left; font-family: inherit; font-size: 0.96rem; font-weight: 700; color: var(--hero-navy); display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+    .acc-btn span { color: var(--gold); font-size: 1.25rem; transition: transform 0.2s ease; }
+    .acc-item.active .acc-btn span { transform: rotate(45deg); }
+    .acc-body { max-height: 0; overflow: hidden; transition: max-height 0.25s ease; padding: 0 20px; color: var(--text-muted); font-size: 0.92rem; }
+    .acc-item.active .acc-body { max-height: 220px; padding-bottom: 18px; }
+
+    .location-card { background: var(--hero-navy); color: var(--white); border-radius: 22px; padding: 32px; border: 1.5px solid rgba(212, 175, 55, 0.45); }
+    .location-card h3 { color: var(--gold-soft); font-size: 1.35rem; margin-bottom: 14px; }
+    .loc-detail { margin-bottom: 14px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); }
+    .loc-detail strong { color: var(--gold-soft); display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    .footer { background: #030A18; color: rgba(255, 255, 255, 0.76); padding: 24px 0; text-align: center; font-size: 0.85rem; border-top: 1px solid rgba(212, 175, 55, 0.22); }
+    .footer-links { margin-top: 8px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { color: var(--gold-soft); font-weight: 600; }
+
+    /* Compact Pop-Up Cartoon Agent -> Direct WhatsApp */
+    .agent-float {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      animation: agentPopBounce 3.4s ease-in-out infinite;
+    }
+    .agent-float:hover {
+      animation-play-state: paused;
+      transform: scale(1.08);
+    }
+    .agent-circle {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, #FFF0A8, #D4AF37);
+      border: 2.5px solid #FFE89A;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    .agent-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .agent-wa-dot {
+      position: fixed;
+      pointer-events: none;
+    }
+    .agent-badge {
+      background: var(--header-navy);
+      color: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 55, 0.65);
+      font-size: 0.66rem;
+      font-weight: 800;
+      padding: 1px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    @keyframes agentPopBounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      45% { transform: translateY(-9px) scale(1.04); }
+      65% { transform: translateY(-3px) scale(0.99); }
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .ba-grid, .salon-grid, .partner-box, .faq-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; background: var(--header-navy); flex-direction: column; padding: 20px; border-bottom: 1px solid rgba(212, 175, 55, 0.35); }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: block; }
+      .nav-actions .btn { display: none; }
+    }
+    @media (max-width: 560px) {
+      .service-cards, .form-row { grid-template-columns: 1fr; }
+      .section-pad { padding: 58px 0; }
+      .partner-box, .booking-card, .location-card { padding: 24px; }
+      .agent-float { bottom: 12px; right: 12px; }
+      .agent-circle { width: 58px; height: 58px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Sticky Smart Header -->
+  <header class="header">
+    <div class="container nav-inner">
+      <a href="#" class="dakshraj-wordmark">
+        <span class="dakshraj-title">DAKSHRAJ</span>
+        <span class="dakshraj-sub">Hair Replacement</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hair-patch">Hair Patch</a></li>
+        <li><a href="#before-after">Before/After</a></li>
+        <li><a href="#lotus-salon">Lotus Salon</a></li>
+        <li><a href="#partners">Salon Partners</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+918305383506" class="icon-btn" title="Call Now">📞</a>
+        <a href="https://www.instagram.com/dakshraj_hair_replacement?dmpr=MWdtaHczM2QweTh1Zw==" target="_blank" rel="noopener noreferrer" class="insta-btn" title="Follow on Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/918305383506?text=नमस्ते%20Dakshraj%20Hair%20Replacement%2C%20मुझे%20फ्री%20कंसल्टेशन%20लेना%20है।" target="_blank" class="btn btn-gold">
+          Free Consultation
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="hero" id="hair-patch">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow eyebrow-gold">100% Privacy • Non-Surgical Studio</span>
+
+        <div class="hero-brand-lockup">
+          <div class="dakshraj-wordmark">
+            <span class="dakshraj-title">DAKSHRAJ</span>
+            <span class="dakshraj-sub">Hair Replacement</span>
+          </div>
+        </div>
+
+        <h1 class="hindi">
+          प्राकृतिक बाल, नया आत्मविश्वास — <span>बिना किसी सर्जरी</span> के।
+        </h1>
+        <p class="hero-desc hindi">
+          कसरावद में आपको मिलती है कस्टम-मैच्ड हेयर पैच फिटिंग, 100% प्राइवेसी और उसी छत के नीचे Lotus Luxury Salon का प्रीमियम ग्रूमिंग अनुभव।
+        </p>
+
+        <div class="trust-pills">
+          <span class="pill"><i>✔</i> Natural Look</span>
+          <span class="pill"><i>✔</i> Confident You</span>
+          <span class="pill"><i>✔</i> Long-Lasting Results</span>
+          <span class="pill"><i>✔</i> Zero Surgery</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="https://wa.me/918305383506?text=नमस्ते%2C%20मुझे%20Dakshraj%20Hair%20Replacement%20के%20लिए%20WhatsApp%20कंसल्टेशन%20चाहिए।" target="_blank" class="btn btn-gold">
+            WhatsApp Consultation
+          </a>
+          <a href="#lotus-salon" class="btn btn-outline-light">
+            Book Salon Slot
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-media">
+          <video autoplay muted loop playsinline controls poster="./photos/after-01.jpg">
+            <source src="./photos/reel.mp4" type="video/mp4" />
+            <source src="./video_1.mp4" type="video/mp4" />
+          </video>
+          <div class="media-badge">
+            <div>
+              <strong>Dakshraj × Lotus Luxury</strong>
+              <small>Bank of India के सामने, कसरावद</small>
+            </div>
+            <span style="color: var(--gold-soft); font-weight: 800;">★ 5.0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Before/After Line Slider + Multi-Case Switcher -->
+  <section class="section-pad ba-section" id="before-after">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-wine">Interactive Comparison</span>
+        <h2 class="hindi">लाइन खींचकर देखें — Before &amp; After (8 Cases)</h2>
+        <p class="hindi">
+          बीच की लाइन को इधर-उधर स्लाइड करें और नीचे से केस #1 से #8 बदलकर अलग-अलग ट्रांसफॉर्मेशन देखें।
+        </p>
+      </div>
+
+      <div class="ba-grid">
+        <div>
+          <div class="ba-slider-wrap" id="baWrap">
+            <img id="baAfterImg" alt="After Hair Replacement Look" />
+            <span class="ba-label ba-label-after">AFTER</span>
+
+            <div class="ba-before-layer" id="baBeforeLayer">
+              <img id="baBeforeImg" alt="Before Hair Replacement Look" />
+            </div>
+            <span class="ba-label ba-label-before">BEFORE</span>
+
+            <div class="ba-handle" id="baHandle">⇄</div>
+            <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Before and After Comparison Slider" />
+          </div>
+
+          <div class="case-controls">
+            <button type="button" class="case-nav-btn" id="prevCase">← पिछला</button>
+            <div class="case-pills" id="casePills"></div>
+            <button type="button" class="case-nav-btn" id="nextCase">अगला →</button>
+          </div>
+          <div class="case-caption" id="caseCaption">Case 1 / 8</div>
+        </div>
+
+        <div>
+          <div class="feature-list">
+            <div class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <div>
+                <h3 class="hindi">कस्टम डेंसिटी और कलर मैचिंग</h3>
+                <p class="hindi">आपके साइड और बैक बालों के रंग व टेक्सचर से 100% मेल खाता हुआ प्राकृतिक लुक।</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🏊</div>
+              <div>
+                <h3 class="hindi">जिम, स्विमिंग और डेली वियर के लिए सेफ</h3>
+                <p class="hindi">पसीना, बारिश, बाइक ड्राइविंग और रोज़मर्रा के कामों में पूरी तरह मज़बूत और आरामदायक।</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">🔒</div>
+              <div>
+                <h3 class="hindi">100% गोपनीयता की गारंटी</h3>
+                <p class="hindi">आपका कंसल्टेशन और हेयर पैच फिटिंग पूरी प्राइवेसी के साथ किया जाता है।</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-note hindi">
+            कीमत फिक्स नहीं है — बाल के एरिया और क्वालिटी के अनुसार <strong>Consultation-based Best Pricing</strong>।
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://wa.me/918305383506?text=नमस्ते%2C%20मुझे%20हेयर%20पैच%20कंसल्टेशन%20और%20बेस्ट%20प्राइस%20जानकारी%20चाहिए।" target="_blank" class="btn btn-gold">
+              Check My Best Price on WhatsApp →
+            </a>
+            <a href="https://www.instagram.com/dakshraj_hair_replacement?dmpr=MWdtaHczM2QweTh1Zw==" target="_blank" rel="noopener noreferrer" class="case-nav-btn" style="padding:12px 18px;">
+              Follow on Instagram
+            </a>
+          </div>
+
+          <div class="logo-strip" id="logoStrip">
+            <img id="studioLogoImg" src="./photos/logo.png" alt="Dakshraj Logo" />
+            <div>
+              <strong style="color: var(--gold-soft); display: block; font-size: 0.96rem;">DAKSHRAJ Certified Studio</strong>
+              <span class="hindi" style="font-size: 0.84rem; color: rgba(255,255,255,0.82);">
+                फ़ोल्डर में <code>photos/logo.png</code> या <code>photos/logo.jpg</code> रखने पर अपने आप दिखेगा।
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Lotus Luxury Salon & Booking Section -->
+  <section class="section-pad salon-section" id="lotus-salon">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-gold">Powered by Dakshraj</span>
+        <h2>Lotus Luxury Salon — Online Booking</h2>
+        <p class="hindi">एयर-कंडीशन्ड लग्ज़री मेन्स सैलून और ग्रूमिंग सेवाएँ। अपना पसंदीदा समय चुनें और सीधे WhatsApp पर बुकिंग कन्फर्म करें।</p>
+      </div>
+
+      <div class="salon-grid">
+        <div class="service-cards">
+          <div class="service-card"><span>✂️</span><h3>Hair Cut</h3><p class="hindi">फेस-शेप के हिसाब से क्लासिक, फेड और प्रीमियम स्टाइलिंग।</p></div>
+          <div class="service-card"><span>🧔</span><h3>Men's Grooming</h3><p class="hindi">बियर्ड शेपिंग, लग्ज़री शेव और ग्रूम मेकओवर पैकेज।</p></div>
+          <div class="service-card"><span>✨</span><h3>Facial &amp; Skin Care</h3><p class="hindi">डी-टैन, ग्लो फेशियल और डीप क्लींजिंग ट्रीटमेंट।</p></div>
+          <div class="service-card"><span>💧</span><h3>Hair Spa</h3><p class="hindi">डैंड्रफ कंट्रोल, हेयर रिपेयर और रिलैक्सिंग हेड मसाज।</p></div>
+          <div class="service-card full"><span>🎨</span><h3>Hair Color &amp; Maintenance</h3><p class="hindi">ग्रे कवरेज, अमोनिया-फ्री कलर और हेयर पैच री-फिक्सिंग व सर्विसिंग।</p></div>
+        </div>
+
+        <div class="booking-card">
+          <h3 class="hindi">अपनी सीट अभी बुक करें</h3>
+          <p class="hindi">डिटेल्स भरें — एक क्लिक में WhatsApp पर प्री-फिल्ड बुकिंग संदेश खुल जाएगा।</p>
+          <form id="bookingForm">
+            <div class="form-group"><label for="custName">आपका नाम *</label><input type="text" id="custName" placeholder="उदा. राहुल शर्मा" required /></div>
+            <div class="form-group">
+              <label for="service">सर्विस चुनें *</label>
+              <select id="service" required>
+                <option value="Hair Cut">Hair Cut</option>
+                <option value="Men's Grooming / Beard">Men's Grooming / Beard</option>
+                <option value="Facial & Skin Care">Facial &amp; Skin Care</option>
+                <option value="Hair Spa">Hair Spa</option>
+                <option value="Hair Color">Hair Color</option>
+                <option value="Hair Patch Consultation">Hair Patch Consultation (Dakshraj)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="bookDate">तारीख *</label><input type="date" id="bookDate" required /></div>
+              <div class="form-group">
+                <label for="timeSlot">समय *</label>
+                <select id="timeSlot" required>
+                  <option value="10:00 AM - 12:00 PM">10:00 AM - 12:00 PM</option>
+                  <option value="12:00 PM - 02:00 PM">12:00 PM - 02:00 PM</option>
+                  <option value="02:00 PM - 05:00 PM">02:00 PM - 05:00 PM</option>
+                  <option value="05:00 PM - 08:30 PM">05:00 PM - 08:30 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group"><label for="notes">विशेष नोट (Optional)</label><textarea id="notes" rows="2" placeholder="कोई खास पसंद या सवाल..."></textarea></div>
+            <button type="submit" class="btn btn-gold" style="width: 100%;">Confirm Booking on WhatsApp →</button>
+          </form>
+          <div class="booking-summary" id="bookingSummary"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. B2B Partner Section -->
+  <section class="section-pad partner-section" id="partners">
+    <div class="container">
+      <div class="partner-box">
+        <div>
+          <span class="eyebrow eyebrow-gold">Khargone District B2B Network</span>
+          <h2 class="hindi">सैलून संचालक हैं? हमारे साथ जुड़ें और अतिरिक्त आय कमाएँ।</h2>
+          <p class="hindi">कसरावद और पूरे खरगोन जिले के बार्बर भाइयों और सैलून ऑनर्स के लिए Dakshraj Hair Replacement का रेफरल पार्टनर प्रोग्राम।</p>
+          <div class="partner-perks">
+            <span class="pill"><i>★</i> Referral Commission</span>
+            <span class="pill"><i>★</i> Poster &amp; Partner Cards</span>
+            <span class="pill"><i>★</i> Full Technical Support</span>
+          </div>
+        </div>
+        <div>
+          <a href="https://wa.me/918305383506?text=नमस्ते%2C%20मैं%20खरगोन%20जिले%20से%20सैलून%20पार्टनर%20प्रोग्राम%20की%20जानकारी%20लेना%20चाहता%20हूँ।" target="_blank" class="btn btn-gold" style="width: 100%;">
+            Join as Salon Partner
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ & Location -->
+  <section class="section-pad faq-section" id="location">
+    <div class="container faq-grid">
+      <div>
+        <span class="eyebrow eyebrow-wine">FAQ</span>
+        <h2 class="hindi" style="color: var(--hero-navy); margin-bottom: 20px;">अक्सर पूछे जाने वाले सवाल</h2>
+        <div class="accordion">
+          <div class="acc-item active">
+            <button class="acc-btn hindi">क्या हेयर पैच में कोई दर्द या सर्जरी होती है? <span>+</span></button>
+            <div class="acc-body hindi">बिल्कुल नहीं। यह 100% नॉन-सर्जिकल प्रक्रिया है जिसमें किसी भी तरह का दर्द या ऑपरेशन नहीं होता।</div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn hindi">क्या मेरी पहचान और प्राइवेसी सुरक्षित रहेगी? <span>+</span></button>
+            <div class="acc-body hindi">जी हाँ, हम 100% गोपनीयता का पालन करते हैं। आपकी अनुमति के बिना कोई भी फोटो शेयर नहीं किया जाता।</div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn hindi">मेंटेनेंस कितने दिन में करानी होती है? <span>+</span></button>
+            <div class="acc-body hindi">हर 20 से 30 दिन में सामान्य सर्विसिंग (वॉश व री-फिक्सिंग) की सलाह दी जाती है।</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-card">
+        <h3>Visit Our Studio</h3>
+        <div class="loc-detail hindi"><strong>पता</strong>बैंक ऑफ इंडिया के सामने, कसरावद, जिला खरगोन, मध्य प्रदेश</div>
+        <div class="loc-detail"><strong>Phone &amp; WhatsApp</strong><a href="tel:+918305383506" style="color: var(--gold-soft); font-weight: 700;">+91 83053 83506</a></div>
+        <div class="loc-detail hindi"><strong>समय</strong>प्रतिदिन सुबह 10:00 बजे से रात 8:30 बजे तक</div>
+        <a href="https://maps.app.goo.gl/C93QV3Uhq9mBJV9GA" target="_blank" class="map-link-btn">
+          📍 Get Directions on Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © 2026 DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon • Kasrawad, Khargone (M.P.)
+      <div class="footer-links">
+        <a href="https://www.instagram.com/dakshraj_hair_replacement?dmpr=MWdtaHczM2QweTh1Zw==" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/918305383506" target="_blank">WhatsApp</a>
+        <a href="https://maps.app.goo.gl/C93QV3Uhq9mBJV9GA" target="_blank">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Compact Pop-Up Cartoon Agent -> Direct WhatsApp -->
+  <a
+    href="https://wa.me/918305383506?text=नमस्ते%20Dakshraj%20Agent%2C%20मुझे%20हेयर%20रिप्लेसमेंट%20/%20सैलून%20बुकिंग%20की%20जानकारी%20चाहिए।"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="agent-float"
+    title="WhatsApp Agent"
+  >
+    <div class="agent-circle">
+      <img
+        id="agentImg"
+        src="./photos/agent.png"
+        alt="Dakshraj Cartoon Agent"
+        onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%2306142E%22/><path d=%22M12 62c2-11 9-17 20-17s18 6 20 17%22 fill=%22%23143366%22/><circle cx=%2232%22 cy=%2228%22 r=%2213%22 fill=%22%23F5CBA7%22/><path d=%22M19 26c0-10 6-15 14-15 8 0 13 5 13 13-3-3-7-5-11-5-6 0-10 3-16 7z%22 fill=%22%23161822%22/><rect x=%2223%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><rect x=%2234%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><path d=%22M27 35c2.5 2.5 7.5 2.5 10 0%22 fill=%22none%22 stroke=%22%237E351D%22 stroke-width=%222%22 stroke-linecap=%22round%22/></svg>';"
+      />
+    </div>
+    <span class="agent-badge">Agent</span>
+  </a>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // Auto logo fallback: logo.png -> logo.jpg -> hide strip if neither exists
+    const studioLogoImg = document.getElementById('studioLogoImg');
+    const logoStrip = document.getElementById('logoStrip');
+    studioLogoImg.addEventListener('error', () => {
+      if (!studioLogoImg.dataset.triedJpg) {
+        studioLogoImg.dataset.triedJpg = '1';
+        studioLogoImg.src = './photos/logo.jpg';
+      } else {
+        logoStrip.style.display = 'none';
+      }
+    });
+
+    // Before/After Line Slider Logic
+    const baRange = document.getElementById('baRange');
+    const baBeforeLayer = document.getElementById('baBeforeLayer');
+    const baBeforeImg = document.getElementById('baBeforeImg');
+    const baHandle = document.getElementById('baHandle');
+    const baWrap = document.getElementById('baWrap');
+    const baAfterImg = document.getElementById('baAfterImg');
+
+    function syncBeforeWidth() {
+      baBeforeImg.style.width = baWrap.offsetWidth + 'px';
+    }
+    window.addEventListener('resize', syncBeforeWidth);
+    syncBeforeWidth();
+
+    baRange.addEventListener('input', (e) => {
+      const val = e.target.value + '%';
+      baBeforeLayer.style.width = val;
+      baHandle.style.left = val;
+    });
+
+    // Auto-Folder Before & After Cases (photos/before-01.jpg ... after-08.jpg)
+    const fallbackBefore = [
+      "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80"
+    ];
+    const fallbackAfter = [
+      "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1000&q=80"
+    ];
+
+    const totalCases = 8;
+    const cases = Array.from({ length: totalCases }, (_, i) => {
+      const num = String(i + 1).padStart(2, '0');
+      return {
+        num,
+        before: `./photos/before-${num}.jpg`,
+        after: `./photos/after-${num}.jpg`,
+        fallbackBefore: fallbackBefore[i % fallbackBefore.length],
+        fallbackAfter: fallbackAfter[i % fallbackAfter.length]
+      };
+    });
+
+    let activeCase = 0;
+    const pillsWrap = document.getElementById('casePills');
+    const captionEl = document.getElementById('caseCaption');
+
+    function attachSmartImg(imgEl, primarySrc, fallbackSrc) {
+      imgEl.onerror = () => {
+        imgEl.onerror = null;
+        imgEl.src = fallbackSrc;
+      };
+      imgEl.src = primarySrc;
+    }
+
+    function renderCase(index) {
+      activeCase = (index + cases.length) % cases.length;
+      const item = cases[activeCase];
+      attachSmartImg(baBeforeImg, item.before, item.fallbackBefore);
+      attachSmartImg(baAfterImg, item.after, item.fallbackAfter);
+      captionEl.textContent = `Case ${activeCase + 1} / ${cases.length} — before-${item.num}.jpg ↔ after-${item.num}.jpg`;
+      document.querySelectorAll('.case-pill').forEach((p, i) => p.classList.toggle('active', i === activeCase));
+      baRange.value = 50;
+      baBeforeLayer.style.width = '50%';
+      baHandle.style.left = '50%';
+      syncBeforeWidth();
+    }
+
+    cases.forEach((item, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'case-pill' + (i === 0 ? ' active' : '');
+      btn.textContent = item.num;
+      btn.addEventListener('click', () => renderCase(i));
+      pillsWrap.appendChild(btn);
+    });
+
+    document.getElementById('prevCase').addEventListener('click', () => renderCase(activeCase - 1));
+    document.getElementById('nextCase').addEventListener('click', () => renderCase(activeCase + 1));
+    renderCase(0);
+
+    // Booking Form
+    const bookDate = document.getElementById('bookDate');
+    const today = new Date().toISOString().split('T')[0];
+    bookDate.value = today;
+    bookDate.min = today;
+
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const service = document.getElementById('service').value;
+      const date = document.getElementById('bookDate').value;
+      const slot = document.getElementById('timeSlot').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      const msg =
+        `नमस्ते Lotus Luxury Salon / Dakshraj,\n` +
+        `मेरी नई अपॉइंटमेंट बुकिंग:\n• नाम: ${name}\n• सर्विस: ${service}\n• तारीख: ${date}\n• समय: ${slot}` +
+        (notes ? `\n• नोट: ${notes}` : '');
+
+      const summary = document.getElementById('bookingSummary');
+      summary.style.display = 'block';
+      summary.innerHTML = `<strong>बुकिंग सारांश तैयार है:</strong> ${name} | ${service} | ${date} (${slot})`;
+      window.open(`https://wa.me/918305383506?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+
+    document.querySelectorAll('.acc-btn').forEach((btn) => {
+      btn.addEventListener('click', () => btn.parentElement.classList.toggle('active'));
+    });
+  </script>
+</body>
+</html>
