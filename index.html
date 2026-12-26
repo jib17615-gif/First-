@@ -303,10 +303,6 @@
       height: 100%;
       object-fit: cover;
     }
-    .agent-wa-dot {
-      position: fixed;
-      pointer-events: none;
-    }
     .agent-badge {
       background: var(--header-navy);
       color: var(--gold-soft);
@@ -413,8 +409,8 @@
 
       <div class="hero-stage">
         <div class="hero-media">
-          <video autoplay muted loop playsinline controls poster="./photos/after-01.jpg">
-            <source src="./photos/reel.mp4" type="video/mp4" />
+          <video autoplay muted loop playsinline controls poster="./after-01.jpg">
+            <source src="./reel.mp4" type="video/mp4" />
             <source src="./video_1.mp4" type="video/mp4" />
           </video>
           <div class="media-badge">
@@ -502,11 +498,11 @@
           </div>
 
           <div class="logo-strip" id="logoStrip">
-            <img id="studioLogoImg" src="./photos/logo.png" alt="Dakshraj Logo" />
+            <img id="studioLogoImg" src="./logo.png" alt="Dakshraj Logo" />
             <div>
               <strong style="color: var(--gold-soft); display: block; font-size: 0.96rem;">DAKSHRAJ Certified Studio</strong>
               <span class="hindi" style="font-size: 0.84rem; color: rgba(255,255,255,0.82);">
-                फ़ोल्डर में <code>photos/logo.png</code> या <code>photos/logo.jpg</code> रखने पर अपने आप दिखेगा।
+                <code>index.html</code> के साथ ही <code>logo.png</code> या <code>logo.jpg</code> रखने पर अपने आप दिखेगा।
               </span>
             </div>
           </div>
@@ -649,7 +645,7 @@
     <div class="agent-circle">
       <img
         id="agentImg"
-        src="./photos/agent.png"
+        src="./agent.png"
         alt="Dakshraj Cartoon Agent"
         onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%2306142E%22/><path d=%22M12 62c2-11 9-17 20-17s18 6 20 17%22 fill=%22%23143366%22/><circle cx=%2232%22 cy=%2228%22 r=%2213%22 fill=%22%23F5CBA7%22/><path d=%22M19 26c0-10 6-15 14-15 8 0 13 5 13 13-3-3-7-5-11-5-6 0-10 3-16 7z%22 fill=%22%23161822%22/><rect x=%2223%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><rect x=%2234%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><path d=%22M27 35c2.5 2.5 7.5 2.5 10 0%22 fill=%22none%22 stroke=%22%237E351D%22 stroke-width=%222%22 stroke-linecap=%22round%22/></svg>';"
       />
@@ -668,7 +664,7 @@
     studioLogoImg.addEventListener('error', () => {
       if (!studioLogoImg.dataset.triedJpg) {
         studioLogoImg.dataset.triedJpg = '1';
-        studioLogoImg.src = './photos/logo.jpg';
+        studioLogoImg.src = './logo.jpg';
       } else {
         logoStrip.style.display = 'none';
       }
@@ -694,7 +690,7 @@
       baHandle.style.left = val;
     });
 
-    // Auto-Folder Before & After Cases (photos/before-01.jpg ... after-08.jpg)
+    // Same-Folder Before & After Cases (before-01.jpg ... after-08.jpg next to index.html)
     const fallbackBefore = [
       "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80",
@@ -713,8 +709,8 @@
       const num = String(i + 1).padStart(2, '0');
       return {
         num,
-        before: `./photos/before-${num}.jpg`,
-        after: `./photos/after-${num}.jpg`,
+        before: `./before-${num}.jpg`,
+        after: `./after-${num}.jpg`,
         fallbackBefore: fallbackBefore[i % fallbackBefore.length],
         fallbackAfter: fallbackAfter[i % fallbackAfter.length]
       };
