@@ -12,7 +12,6 @@
 
   <style>
     :root {
-      /* Differentiated Brand Palette */
       --header-navy: #040E22;
       --hero-navy: #0D254F;
       --hero-navy-2: #143366;
@@ -46,6 +45,18 @@
 
     .container { width: min(92%, var(--max-w)); margin: 0 auto; }
     .hindi { font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif; }
+
+    /* Brand Logo Image */
+    .brand-logo-img {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #FFFFFF;
+      padding: 2px;
+      border: 1.5px solid var(--gold);
+      flex-shrink: 0;
+    }
 
     /* Dakshraj Wordmark */
     .dakshraj-wordmark { display: flex; flex-direction: column; line-height: 1.05; }
@@ -117,6 +128,7 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
     .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; gap: 16px; }
+    .header-brand { display: flex; align-items: center; gap: 10px; }
     .header .dakshraj-title { font-size: 1.28rem; }
     .header .dakshraj-sub { font-size: 0.72rem; }
 
@@ -135,7 +147,6 @@
     }
     .icon-btn:hover { transform: scale(1.06); }
 
-    /* Golden Round Instagram Icon (Matches Call Icon) */
     .insta-btn {
       width: 42px; height: 42px; border-radius: 50%;
       display: grid; place-items: center;
@@ -159,10 +170,12 @@
     .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 44px; align-items: center; }
 
     .hero-brand-lockup {
-      display: inline-block; margin-bottom: 18px; padding: 12px 22px; border-radius: 14px;
+      display: inline-flex; align-items: center; gap: 14px;
+      margin-bottom: 18px; padding: 12px 22px; border-radius: 14px;
       background: linear-gradient(180deg, #07193B, #040F26); border: 2px solid var(--gold);
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
+    .hero-brand-lockup .brand-logo-img { width: 62px; height: 62px; }
     .hero-brand-lockup .dakshraj-title { font-size: clamp(1.65rem, 3vw, 2.3rem); }
     .hero-brand-lockup .dakshraj-sub { font-size: 0.92rem; justify-content: center; margin-top: 2px; }
 
@@ -216,7 +229,7 @@
     .price-note { background: rgba(212, 175, 55, 0.16); border-left: 4px solid var(--gold); padding: 14px 16px; border-radius: 10px; font-size: 0.92rem; font-weight: 600; color: var(--hero-navy); margin-bottom: 20px; }
 
     .logo-strip { margin-top: 22px; background: var(--header-navy); color: var(--white); border: 1.5px solid rgba(212, 175, 55, 0.45); border-radius: 16px; padding: 16px 20px; display: flex; align-items: center; gap: 16px; }
-    .logo-strip img { width: 64px; height: 64px; border-radius: 12px; object-fit: contain; background: #FFFFFF; padding: 4px; border: 2px solid var(--gold); flex-shrink: 0; }
+    .logo-strip img { width: 68px; height: 68px; border-radius: 12px; object-fit: contain; background: #FFFFFF; padding: 4px; border: 2px solid var(--gold); flex-shrink: 0; }
 
     /* 4. Lotus Luxury Salon */
     .salon-section {
@@ -267,58 +280,50 @@
     .loc-detail strong { color: var(--gold-soft); display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
 
     .footer { background: #030A18; color: rgba(255, 255, 255, 0.76); padding: 24px 0; text-align: center; font-size: 0.85rem; border-top: 1px solid rgba(212, 175, 55, 0.22); }
+    .footer-brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .footer-brand img { width: 34px; height: 34px; object-fit: contain; border-radius: 6px; background: #FFFFFF; padding: 2px; border: 1px solid var(--gold); }
     .footer-links { margin-top: 8px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
     .footer-links a { color: var(--gold-soft); font-weight: 600; }
 
-    /* Compact Pop-Up Cartoon Agent -> Direct WhatsApp */
+    /* Larger Borderless Pop-Up Agent (No Background, No Border) -> Direct WhatsApp */
     .agent-float {
       position: fixed;
-      bottom: 18px;
-      right: 18px;
+      bottom: 8px;
+      right: 10px;
       z-index: 999;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 3px;
-      animation: agentPopBounce 3.4s ease-in-out infinite;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+      animation: agentPopBounce 3.1s ease-in-out infinite;
+      cursor: pointer;
     }
     .agent-float:hover {
       animation-play-state: paused;
-      transform: scale(1.08);
+      transform: scale(1.06);
     }
     .agent-circle {
-      width: 66px;
-      height: 66px;
-      border-radius: 50%;
-      background: radial-gradient(circle at 30% 25%, #FFF0A8, #D4AF37);
-      border: 2.5px solid #FFE89A;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      position: relative;
+      width: 156px;
+      height: auto;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      overflow: visible;
     }
     .agent-circle img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .agent-badge {
-      background: var(--header-navy);
-      color: var(--gold-soft);
-      border: 1px solid rgba(212, 175, 55, 0.65);
-      font-size: 0.66rem;
-      font-weight: 800;
-      padding: 1px 8px;
-      border-radius: 999px;
-      letter-spacing: 0.03em;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      height: auto;
+      object-fit: contain;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.42));
     }
 
     @keyframes agentPopBounce {
       0%, 100% { transform: translateY(0) scale(1); }
-      45% { transform: translateY(-9px) scale(1.04); }
-      65% { transform: translateY(-3px) scale(0.99); }
+      45% { transform: translateY(-11px) scale(1.04); }
+      65% { transform: translateY(-4px) scale(0.99); }
     }
 
     @media (max-width: 960px) {
@@ -332,8 +337,8 @@
       .service-cards, .form-row { grid-template-columns: 1fr; }
       .section-pad { padding: 58px 0; }
       .partner-box, .booking-card, .location-card { padding: 24px; }
-      .agent-float { bottom: 12px; right: 12px; }
-      .agent-circle { width: 58px; height: 58px; }
+      .agent-float { bottom: 6px; right: 6px; }
+      .agent-circle { width: 126px; }
     }
   </style>
 </head>
@@ -342,9 +347,12 @@
   <!-- 1. Sticky Smart Header -->
   <header class="header">
     <div class="container nav-inner">
-      <a href="#" class="dakshraj-wordmark">
-        <span class="dakshraj-title">DAKSHRAJ</span>
-        <span class="dakshraj-sub">Hair Replacement</span>
+      <a href="#" class="header-brand">
+        <img src="./logo.png" alt="Dakshraj Logo" class="brand-logo-img js-logo-img" />
+        <span class="dakshraj-wordmark">
+          <span class="dakshraj-title">DAKSHRAJ</span>
+          <span class="dakshraj-sub">Hair Replacement</span>
+        </span>
       </a>
 
       <ul class="nav-links" id="navLinks">
@@ -377,6 +385,7 @@
         <span class="eyebrow eyebrow-gold">100% Privacy • Non-Surgical Studio</span>
 
         <div class="hero-brand-lockup">
+          <img src="./logo.png" alt="Dakshraj Logo" class="brand-logo-img js-logo-img" />
           <div class="dakshraj-wordmark">
             <span class="dakshraj-title">DAKSHRAJ</span>
             <span class="dakshraj-sub">Hair Replacement</span>
@@ -498,11 +507,11 @@
           </div>
 
           <div class="logo-strip" id="logoStrip">
-            <img id="studioLogoImg" src="./logo.png" alt="Dakshraj Logo" />
+            <img id="studioLogoImg" src="./logo.png" alt="Dakshraj Logo" class="js-logo-img" />
             <div>
               <strong style="color: var(--gold-soft); display: block; font-size: 0.96rem;">DAKSHRAJ Certified Studio</strong>
               <span class="hindi" style="font-size: 0.84rem; color: rgba(255,255,255,0.82);">
-                <code>index.html</code> के साथ ही <code>logo.png</code> या <code>logo.jpg</code> रखने पर अपने आप दिखेगा।
+                <code>index.html</code> के साथ ही <code>logo.png</code> रखने पर सभी जगह अपने आप दिखेगा।
               </span>
             </div>
           </div>
@@ -625,7 +634,10 @@
 
   <footer class="footer">
     <div class="container">
-      © 2026 DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon • Kasrawad, Khargone (M.P.)
+      <div class="footer-brand">
+        <img src="./logo.png" alt="Dakshraj Logo" class="js-logo-img" />
+        <span>© 2026 DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon • Kasrawad, Khargone (M.P.)</span>
+      </div>
       <div class="footer-links">
         <a href="https://www.instagram.com/dakshraj_hair_replacement?dmpr=MWdtaHczM2QweTh1Zw==" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://wa.me/918305383506" target="_blank">WhatsApp</a>
@@ -634,23 +646,21 @@
     </div>
   </footer>
 
-  <!-- Compact Pop-Up Cartoon Agent -> Direct WhatsApp -->
+  <!-- Larger Borderless Pop-Up Agent -> Direct WhatsApp -->
   <a
     href="https://wa.me/918305383506?text=नमस्ते%20Dakshraj%20Agent%2C%20मुझे%20हेयर%20रिप्लेसमेंट%20/%20सैलून%20बुकिंग%20की%20जानकारी%20चाहिए।"
     target="_blank"
     rel="noopener noreferrer"
     class="agent-float"
-    title="WhatsApp Agent"
+    title="Chat on WhatsApp"
   >
     <div class="agent-circle">
       <img
         id="agentImg"
         src="./agent.png"
-        alt="Dakshraj Cartoon Agent"
-        onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%2306142E%22/><path d=%22M12 62c2-11 9-17 20-17s18 6 20 17%22 fill=%22%23143366%22/><circle cx=%2232%22 cy=%2228%22 r=%2213%22 fill=%22%23F5CBA7%22/><path d=%22M19 26c0-10 6-15 14-15 8 0 13 5 13 13-3-3-7-5-11-5-6 0-10 3-16 7z%22 fill=%22%23161822%22/><rect x=%2223%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><rect x=%2234%22 y=%2225%22 width=%227%22 height=%225%22 rx=%221.5%22 fill=%22none%22 stroke=%22%23D4AF37%22 stroke-width=%221.6%22/><path d=%22M27 35c2.5 2.5 7.5 2.5 10 0%22 fill=%22none%22 stroke=%22%237E351D%22 stroke-width=%222%22 stroke-linecap=%22round%22/></svg>';"
+        alt="Dakshraj WhatsApp Agent"
       />
     </div>
-    <span class="agent-badge">Agent</span>
   </a>
 
   <script>
@@ -658,16 +668,11 @@
       document.getElementById('navLinks').classList.toggle('open');
     });
 
-    // Auto logo fallback: logo.png -> logo.jpg -> hide strip if neither exists
-    const studioLogoImg = document.getElementById('studioLogoImg');
-    const logoStrip = document.getElementById('logoStrip');
-    studioLogoImg.addEventListener('error', () => {
-      if (!studioLogoImg.dataset.triedJpg) {
-        studioLogoImg.dataset.triedJpg = '1';
-        studioLogoImg.src = './logo.jpg';
-      } else {
-        logoStrip.style.display = 'none';
-      }
+    // All logo slots use ./logo.png; hide only if missing
+    document.querySelectorAll('.js-logo-img').forEach((img) => {
+      img.addEventListener('error', () => {
+        img.style.display = 'none';
+      });
     });
 
     // Before/After Line Slider Logic
@@ -690,7 +695,6 @@
       baHandle.style.left = val;
     });
 
-    // Same-Folder Before & After Cases (before-01.jpg ... after-08.jpg next to index.html)
     const fallbackBefore = [
       "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80",
