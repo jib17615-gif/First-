@@ -6,7 +6,7 @@
   <title>DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon | कसरावद, खरगोन</title>
   <meta name="description" content="बिना सर्जरी के प्राकृतिक हेयर रिप्लेसमेंट, एसी केबिन और डिजिटल मसाज चेयर के साथ प्रीमियम मेन्स ग्रूमिंग। बैंक ऑफ इंडिया के सामने, कसरावद, जिला खरगोन। कॉल/व्हाट्सएप: +91 8305383506" />
 
-  <!-- Favicon & Social Share Preview (Open Graph + Twitter Card) -->
+  <!-- Favicon & Social Share Preview (1200x630 padded og-share.jpg recommended) -->
   <link rel="icon" type="image/png" href="https://jib17615-gif.github.io/First-/logo.png" />
   <link rel="apple-touch-icon" href="https://jib17615-gif.github.io/First-/logo.png" />
 
@@ -16,15 +16,17 @@
   <meta property="og:url" content="https://jib17615-gif.github.io/First-/" />
   <meta property="og:title" content="DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon | कसरावद" />
   <meta property="og:description" content="बिना सर्जरी हेयर रिप्लेसमेंट, 100% प्राइवेसी, AC केबिन और डिजिटल मसाज चेयर। बैंक ऑफ इंडिया के सामने, कसरावद, खरगोन।" />
-  <meta property="og:image" content="https://jib17615-gif.github.io/First-/logo.png" />
-  <meta property="og:image:secure_url" content="https://jib17615-gif.github.io/First-/logo.png" />
-  <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:alt" content="DAKSHRAJ Hair Replacement Logo" />
+  <meta property="og:image" content="https://jib17615-gif.github.io/First-/og-share.jpg" />
+  <meta property="og:image:secure_url" content="https://jib17615-gif.github.io/First-/og-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon" />
 
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="DAKSHRAJ Hair Replacement &amp; Lotus Luxury Salon | कसरावद" />
   <meta name="twitter:description" content="बिना सर्जरी हेयर रिप्लेसमेंट, 100% प्राइवेसी, AC केबिन और डिजिटल मसाज चेयर। बैंक ऑफ इंडिया के सामने, कसरावद, खरगोन।" />
-  <meta name="twitter:image" content="https://jib17615-gif.github.io/First-/logo.png" />
+  <meta name="twitter:image" content="https://jib17615-gif.github.io/First-/og-share.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -141,10 +143,7 @@
       width: 100%;
     }
 
-    .chair-heading {
-      font-size: clamp(1.7rem, 3vw, 2.45rem);
-      margin-bottom: 12px;
-    }
+    .chair-heading { font-size: clamp(1.7rem, 3vw, 2.45rem); margin-bottom: 12px; }
 
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
@@ -168,8 +167,7 @@
     .section-pad { padding: 80px 0; }
 
     .btn {
-      position: relative;
-      overflow: hidden;
+      position: relative; overflow: hidden;
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
       cursor: pointer; border: none; transition: transform 0.2s ease, box-shadow 0.25s ease;
@@ -178,20 +176,13 @@
     .btn:hover { transform: translateY(-2px); }
     .btn-gold {
       background: linear-gradient(125deg, #FFF6C4 0%, #E7C24D 35%, #C8961E 68%, #FFF0A8 100%);
-      color: #161002;
-      border: 1.5px solid #FFE89A;
+      color: #161002; border: 1.5px solid #FFE89A;
       box-shadow: 0 10px 26px rgba(212, 175, 55, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.7);
     }
     .btn-gold::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -120%;
-      width: 65%;
-      height: 100%;
+      content: ""; position: absolute; top: 0; left: -120%; width: 65%; height: 100%;
       background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
-      transform: skewX(-22deg);
-      transition: left 0.55s ease;
+      transform: skewX(-22deg); transition: left 0.55s ease;
     }
     .btn-gold:hover::after { left: 150%; }
     .btn-outline-light { background: transparent; color: var(--white); border: 1.5px solid rgba(255, 232, 154, 0.65); }
@@ -221,13 +212,10 @@
 
     .nav-actions { display: flex; align-items: center; gap: 10px; }
     .icon-btn, .insta-btn {
-      width: 42px; height: 42px; border-radius: 50%;
-      display: grid; place-items: center;
+      width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
       background: linear-gradient(145deg, #FFF0A8, #D4AF37 62%, #A9790B);
-      color: #161002; border: 2px solid #FFE89A;
-      font-size: 1.08rem; font-weight: 800;
-      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.45);
-      transition: transform 0.2s ease;
+      color: #161002; border: 2px solid #FFE89A; font-size: 1.08rem; font-weight: 800;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.45); transition: transform 0.2s ease;
     }
     .icon-btn:hover, .insta-btn:hover { transform: scale(1.06); }
     .insta-btn svg { width: 20px; height: 20px; fill: #161002; }
@@ -242,8 +230,7 @@
     .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 44px; align-items: center; }
 
     .hero-brand-lockup {
-      display: inline-flex; align-items: center; gap: 14px;
-      margin-bottom: 18px; padding: 12px 22px; border-radius: 14px;
+      display: inline-flex; align-items: center; gap: 14px; margin-bottom: 18px; padding: 12px 22px; border-radius: 14px;
       background: linear-gradient(180deg, #07193B, #020816); border: 2px solid var(--gold);
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     }
@@ -295,10 +282,7 @@
     .case-pills { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
     .case-pill { padding: 6px 11px; border-radius: 999px; border: 1px solid rgba(184, 132, 18, 0.45); background: #FFF8DC; color: var(--hero-navy); font-size: 0.78rem; font-weight: 700; cursor: pointer; }
     .case-pill.active { background: var(--header-navy); color: var(--gold-soft); border-color: var(--gold); }
-    .case-caption {
-      text-align: center; font-size: 0.86rem; color: #8A5E06; font-weight: 800;
-      margin-top: 10px; display: inline-block; width: 100%;
-    }
+    .case-caption { text-align: center; font-size: 0.86rem; color: #8A5E06; font-weight: 800; margin-top: 10px; display: inline-block; width: 100%; }
 
     .feature-list { display: grid; gap: 16px; margin-bottom: 22px; }
     .feature-card { background: var(--white); padding: 18px 20px; border-radius: var(--radius-sm); border: 1px solid rgba(212, 175, 55, 0.28); display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 8px 24px rgba(6, 20, 46, 0.04); }
@@ -308,8 +292,7 @@
 
     .price-note {
       background: linear-gradient(125deg, rgba(255, 240, 168, 0.52), rgba(212, 175, 55, 0.34));
-      border: 1.5px solid rgba(184, 132, 18, 0.55);
-      border-left: 5px solid #B88412; padding: 14px 16px; border-radius: 10px;
+      border: 1.5px solid rgba(184, 132, 18, 0.55); border-left: 5px solid #B88412; padding: 14px 16px; border-radius: 10px;
       font-size: 0.92rem; font-weight: 700; color: var(--hero-navy); margin-bottom: 20px;
     }
 
@@ -319,80 +302,41 @@
     .chair-section {
       background: radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.14), transparent 44%),
                   linear-gradient(155deg, #020714 0%, #07142E 58%, #0E234A 100%);
-      color: var(--white);
-      border-top: 1px solid rgba(212, 175, 55, 0.32);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.32);
+      color: var(--white); border-top: 1px solid rgba(212, 175, 55, 0.32); border-bottom: 1px solid rgba(212, 175, 55, 0.32);
     }
     .chair-section .section-head p { color: rgba(255, 255, 255, 0.84); }
     .chair-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 38px; align-items: center; }
-    .chair-frame {
-      position: relative; border-radius: 22px; overflow: hidden;
-      border: 2.5px solid var(--gold); box-shadow: var(--shadow-lg); background: #030917;
-    }
+    .chair-frame { position: relative; border-radius: 22px; overflow: hidden; border: 2.5px solid var(--gold); box-shadow: var(--shadow-lg); background: #030917; }
     .chair-frame img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-    .chair-tag {
-      position: absolute; top: 14px; left: 14px;
-      background: rgba(2, 7, 20, 0.92); color: var(--gold-soft);
-      border: 1px solid rgba(212, 175, 55, 0.55);
-      padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
-    }
+    .chair-tag { position: absolute; top: 14px; left: 14px; background: rgba(2, 7, 20, 0.92); color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.55); padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
     .chair-photo-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .chair-tab {
-      padding: 7px 13px; border-radius: 999px;
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid rgba(255, 232, 154, 0.52);
-      color: var(--gold-soft); font-size: 0.78rem; font-weight: 700; cursor: pointer;
-    }
-    .chair-tab.active {
-      background: linear-gradient(135deg, #FFF0A8, #D4AF37);
-      color: #161002; border-color: var(--gold-soft);
-    }
+    .chair-tab { padding: 7px 13px; border-radius: 999px; background: rgba(212, 175, 55, 0.12); border: 1px solid rgba(255, 232, 154, 0.52); color: var(--gold-soft); font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+    .chair-tab.active { background: linear-gradient(135deg, #FFF0A8, #D4AF37); color: #161002; border-color: var(--gold-soft); }
     .chair-perks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 18px 0 24px; }
-    .chair-perk {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(212, 175, 55, 0.36);
-      border-radius: 14px; padding: 16px;
-    }
+    .chair-perk { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(212, 175, 55, 0.36); border-radius: 14px; padding: 16px; }
     .chair-perk strong { display: block; color: var(--gold-soft); font-size: 0.96rem; margin-bottom: 4px; }
     .chair-perk span { font-size: 0.86rem; color: rgba(255, 255, 255, 0.82); }
 
-    .gallery-section {
-      background: var(--ivory);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
-    }
+    .gallery-section { background: var(--ivory); border-bottom: 1px solid rgba(212, 175, 55, 0.25); }
     .gallery-stage { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; align-items: center; }
-    .gallery-main-card {
-      position: relative; border-radius: 22px; overflow: hidden;
-      border: 3px solid var(--gold); box-shadow: var(--shadow-lg); background: #030917;
-    }
+    .gallery-main-card { position: relative; border-radius: 22px; overflow: hidden; border: 3px solid var(--gold); box-shadow: var(--shadow-lg); background: #030917; }
     .gallery-main-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
     .gallery-caption-bar {
-      position: absolute; left: 14px; right: 14px; bottom: 14px;
-      background: rgba(2, 7, 20, 0.92); backdrop-filter: blur(8px);
-      border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 14px;
-      padding: 12px 16px; color: var(--white);
+      position: absolute; left: 14px; right: 14px; bottom: 14px; background: rgba(2, 7, 20, 0.92); backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 14px; padding: 12px 16px; color: var(--white);
       display: flex; justify-content: space-between; align-items: center; gap: 12px;
     }
     .gallery-caption-bar strong { color: var(--gold-soft); display: block; font-size: 0.96rem; }
     .gallery-caption-bar span { font-size: 0.82rem; color: rgba(255,255,255,0.84); }
     .gallery-thumbs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-    .gallery-thumb {
-      position: relative; border-radius: 14px; overflow: hidden;
-      border: 2px solid rgba(212, 175, 55, 0.35); cursor: pointer;
-      background: #030917; padding: 0; text-align: left;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
+    .gallery-thumb { position: relative; border-radius: 14px; overflow: hidden; border: 2px solid rgba(212, 175, 55, 0.35); cursor: pointer; background: #030917; padding: 0; text-align: left; transition: transform 0.2s ease, border-color 0.2s ease; }
     .gallery-thumb:hover { transform: translateY(-2px); }
     .gallery-thumb.active { border-color: var(--gold); box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35); }
     .gallery-thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
     .gallery-thumb-label { padding: 7px 10px; background: var(--header-navy); color: var(--gold-soft); font-size: 0.76rem; font-weight: 700; }
     .gallery-nav-row { margin-top: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 
-    .salon-section {
-      background: radial-gradient(circle at 14% 18%, rgba(212, 175, 55, 0.14), transparent 44%),
-                  linear-gradient(155deg, #020714 0%, var(--hero-navy) 55%, var(--hero-navy-2) 100%);
-      color: var(--white); border-top: 1px solid rgba(212, 175, 55, 0.28);
-    }
+    .salon-section { background: radial-gradient(circle at 14% 18%, rgba(212, 175, 55, 0.14), transparent 44%), linear-gradient(155deg, #020714 0%, var(--hero-navy) 55%, var(--hero-navy-2) 100%); color: var(--white); border-top: 1px solid rgba(212, 175, 55, 0.28); }
     .salon-section .section-head p { color: rgba(255, 255, 255, 0.84); }
     .salon-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: start; }
     .service-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -438,11 +382,7 @@
     .footer-links { margin-top: 8px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
     .footer-links a { color: var(--gold-soft); font-weight: 600; }
 
-    .agent-float {
-      position: fixed; bottom: 8px; right: 10px; z-index: 999;
-      background: transparent; border: none; box-shadow: none; padding: 0;
-      animation: agentPopBounce 3.1s ease-in-out infinite; cursor: pointer;
-    }
+    .agent-float { position: fixed; bottom: 8px; right: 10px; z-index: 999; background: transparent; border: none; box-shadow: none; padding: 0; animation: agentPopBounce 3.1s ease-in-out infinite; cursor: pointer; }
     .agent-float:hover { animation-play-state: paused; transform: scale(1.06); }
     .agent-circle { width: 156px; height: auto; background: transparent; border: none; box-shadow: none; overflow: visible; }
     .agent-circle img { width: 100%; height: auto; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.42)); }
@@ -659,11 +599,7 @@
         <div>
           <div class="chair-frame">
             <span class="chair-tag" id="chairBadge">Relax • Rejuvenate • Feel Great</span>
-            <img
-              id="chairImg"
-              src="./massage-chair.png"
-              alt="Lotus Luxury Salon Digital Massage Chair"
-            />
+            <img id="chairImg" src="./massage-chair.png" alt="Lotus Luxury Salon Digital Massage Chair" />
           </div>
           <div class="chair-photo-tabs" id="chairTabs">
             <button type="button" class="chair-tab active" data-chair-idx="0">Chair Front View</button>
@@ -880,13 +816,7 @@
     </div>
   </footer>
 
-  <a
-    href="https://wa.me/918305383506?text=नमस्ते%20Dakshraj%20Agent%2C%20मुझे%20हेयर%20रिप्लेसमेंट%20/%20सैलून%20बुकिंग%20की%20जानकारी%20चाहिए।"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="agent-float"
-    title="Chat on WhatsApp"
-  >
+  <a href="https://wa.me/918305383506?text=नमस्ते%20Dakshraj%20Agent%2C%20मुझे%20हेयर%20रिप्लेसमेंट%20/%20सैलून%20बुकिंग%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer" class="agent-float" title="Chat on WhatsApp">
     <div class="agent-circle">
       <img id="agentImg" src="./agent.png" alt="Dakshraj WhatsApp Agent" />
     </div>
@@ -902,10 +832,7 @@
     });
 
     function attachSmartImg(imgEl, primarySrc, fallbackSrc) {
-      imgEl.onerror = () => {
-        imgEl.onerror = null;
-        imgEl.src = fallbackSrc;
-      };
+      imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = fallbackSrc; };
       imgEl.src = primarySrc;
     }
 
@@ -915,21 +842,9 @@
     }
 
     const chairPhotos = [
-      {
-        primary: './massage-chair.png',
-        fallback: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1100&q=80',
-        badge: 'Digital Massage Chair • Front View'
-      },
-      {
-        primary: './massage-chair-2.jpg',
-        fallback: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1100&q=80',
-        badge: 'Full-Body Recline & Comfort'
-      },
-      {
-        primary: './massage-chair-3.jpg',
-        fallback: 'https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1100&q=80',
-        badge: 'Private AC Cabin Relaxation'
-      }
+      { primary: './massage-chair.png', fallback: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1100&q=80', badge: 'Digital Massage Chair • Front View' },
+      { primary: './massage-chair-2.jpg', fallback: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1100&q=80', badge: 'Full-Body Recline & Comfort' },
+      { primary: './massage-chair-3.jpg', fallback: 'https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1100&q=80', badge: 'Private AC Cabin Relaxation' }
     ];
     const chairImg = document.getElementById('chairImg');
     const chairBadge = document.getElementById('chairBadge');
@@ -941,40 +856,14 @@
       if (chairBadge) chairBadge.textContent = item.badge;
       chairTabs.forEach((t, i) => t.classList.toggle('active', i === idx));
     }
-    chairTabs.forEach((tab) => {
-      tab.addEventListener('click', () => setChairPhoto(Number(tab.dataset.chairIdx)));
-    });
+    chairTabs.forEach((tab) => { tab.addEventListener('click', () => setChairPhoto(Number(tab.dataset.chairIdx))); });
     setChairPhoto(0);
 
     const salonPhotos = [
-      {
-        title: 'Lotus Luxury AC Cabin',
-        short: 'AC Cabin',
-        desc: 'कसरावद में साफ़, ठंडा और प्रीमियम मेन्स ग्रूमिंग स्टूडियो।',
-        primary: './salon-1.jpg',
-        fallback: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80'
-      },
-      {
-        title: 'Digital Massage Chair Corner',
-        short: 'Massage Chair',
-        desc: 'थकान मिटाने के लिए डिजिटल मसाज चेयर सेटअप।',
-        primary: './massage-chair.png',
-        fallback: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80'
-      },
-      {
-        title: 'Styling & Hair Patch Zone',
-        short: 'Styling Zone',
-        desc: '100% प्राइवेसी के साथ हेयर पैच फिटिंग और स्टाइलिंग।',
-        primary: './salon-2.jpg',
-        fallback: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=80'
-      },
-      {
-        title: 'Bank of India के सामने, कसरावद',
-        short: 'Studio View',
-        desc: 'आसान पहुँच वाला लोकेशन — घर से ही देखें पूरा व्यू।',
-        primary: './salon-3.jpg',
-        fallback: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80'
-      }
+      { title: 'Lotus Luxury AC Cabin', short: 'AC Cabin', desc: 'कसरावद में साफ़, ठंडा और प्रीमियम मेन्स ग्रूमिंग स्टूडियो।', primary: './salon-1.jpg', fallback: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80' },
+      { title: 'Digital Massage Chair Corner', short: 'Massage Chair', desc: 'थकान मिटाने के लिए डिजिटल मसाज चेयर सेटअप।', primary: './massage-chair.png', fallback: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80' },
+      { title: 'Styling & Hair Patch Zone', short: 'Styling Zone', desc: '100% प्राइवेसी के साथ हेयर पैच फिटिंग और स्टाइलिंग।', primary: './salon-2.jpg', fallback: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1200&q=80' },
+      { title: 'Bank of India के सामने, कसरावद', short: 'Studio View', desc: 'आसान पहुँच वाला लोकेशन — घर से ही देखें पूरा व्यू।', primary: './salon-3.jpg', fallback: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80' }
     ];
 
     let activeGallery = 0;
@@ -991,9 +880,7 @@
       galleryTitle.textContent = item.title;
       galleryDesc.textContent = item.desc;
       galleryCounter.textContent = `${activeGallery + 1} / ${salonPhotos.length}`;
-      document.querySelectorAll('.gallery-thumb').forEach((el, i) => {
-        el.classList.toggle('active', i === activeGallery);
-      });
+      document.querySelectorAll('.gallery-thumb').forEach((el, i) => { el.classList.toggle('active', i === activeGallery); });
     }
 
     salonPhotos.forEach((item, i) => {
@@ -1049,13 +936,7 @@
     const totalCases = 8;
     const cases = Array.from({ length: totalCases }, (_, i) => {
       const num = String(i + 1).padStart(2, '0');
-      return {
-        num,
-        before: `./before-${num}.jpg`,
-        after: `./after-${num}.jpg`,
-        fallbackBefore: fallbackBefore[i % fallbackBefore.length],
-        fallbackAfter: fallbackAfter[i % fallbackAfter.length]
-      };
+      return { num, before: `./before-${num}.jpg`, after: `./after-${num}.jpg`, fallbackBefore: fallbackBefore[i % fallbackBefore.length], fallbackAfter: fallbackAfter[i % fallbackAfter.length] };
     });
 
     let activeCase = 0;
@@ -1112,9 +993,7 @@
       window.open(`https://wa.me/918305383506?text=${encodeURIComponent(msg)}`, '_blank');
     });
 
-    document.querySelectorAll('.acc-btn').forEach((btn) => {
-      btn.addEventListener('click', () => btn.parentElement.classList.toggle('active'));
-    });
+    document.querySelectorAll('.acc-btn').forEach((btn) => { btn.addEventListener('click', () => btn.parentElement.classList.toggle('active')); });
   </script>
 </body>
 </html>
